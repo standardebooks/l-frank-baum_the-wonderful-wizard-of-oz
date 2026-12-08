@@ -31,45 +31,45 @@
 		<dc:title id="title">The Wonderful Wizard of Oz</dc:title>
 		<meta property="file-as" refines="#title">Wonderful Wizard of Oz, The</meta>
 		<dc:subject id="subject-1">Oz (Imaginary place)--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-2">Fantasy literature</dc:subject>
-		<dc:subject id="subject-3">Courage--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-4">Home--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-5">Good and evil--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-6">Dreams--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-7">Gale, Dorothy (Fictitious character)--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-8">Cowardly Lion (Fictitious character)--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-9">Cyclones--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-10">Scarecrow (Fictitious character from Baum)--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-11">Toto (Fictitious character)--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-12">Witches--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-13">Wizard of Oz (Fictitious character)--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-14">Tin Woodman (Fictitious character)--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
+		<dc:subject id="subject-2">Fantasy literature</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85047145</meta>
+		<dc:subject id="subject-3">Courage--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2009122160</meta>
+		<dc:subject id="subject-4">Home--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
+		<dc:subject id="subject-5">Good and evil--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008105340</meta>
+		<dc:subject id="subject-6">Dreams--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2009123809</meta>
+		<dc:subject id="subject-7">Gale, Dorothy (Fictitious character)--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">Unknown</meta>
+		<dc:subject id="subject-8">Cowardly Lion (Fictitious character)--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">Unknown</meta>
+		<dc:subject id="subject-9">Cyclones--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">Unknown</meta>
+		<dc:subject id="subject-10">Scarecrow (Fictitious character from Baum)--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">Unknown</meta>
+		<dc:subject id="subject-11">Toto (Fictitious character)--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-11">LCSH</meta>
 		<meta property="term" refines="#subject-11">Unknown</meta>
+		<dc:subject id="subject-12">Witches--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-12">LCSH</meta>
 		<meta property="term" refines="#subject-12">sh2008113551</meta>
+		<dc:subject id="subject-13">Wizard of Oz (Fictitious character)--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-13">LCSH</meta>
 		<meta property="term" refines="#subject-13">Unknown</meta>
+		<dc:subject id="subject-14">Tin Woodman (Fictitious character)--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-14">LCSH</meta>
 		<meta property="term" refines="#subject-14">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
